@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Refactor Browser Website & Downloads
+    url: https://refactorbrowser.com
+    about: Download Refactor Stable for Mac or Linux and try interactive demos.
+  - name: Refactor Preview & Changelog
+    url: https://refactorbrowser.com/preview
+    about: See what is live in Preview and what is planned next.
+  - name: Privacy & Security Contact
+    url: https://refactorbrowser.com/privacy
+    about: Review Refactor's privacy policy or report security issues to privacy@refactorbrowser.com.

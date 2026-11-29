@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest an improvement, missing Arc habit, or Refactor Tools idea.
+labels: ["feature-request"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow or habit are you trying to solve?
+      description: Describe the friction or what you miss from your previous browser.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior (optional)
+      description: How should this work cleanly in Refactor?
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Primary platform
+      options:
+        - macOS
+        - Linux
+        - Both Mac and Linux
+        - Windows / Mobile (future)
+    validations:
+      required: true
